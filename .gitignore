@@ -45,6 +45,6 @@ Backup[ ]of[ ]*.numbers/
 # Code coverage
 env.sh
 
-# Dependency manager
-Carthage
-Pods
+# Swift Package Manager
+.build/
+.swiftpm/

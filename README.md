@@ -1,7 +1,5 @@
 # ATGValidator
 
-[![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
-[![CocoaPods](https://img.shields.io/cocoapods/v/ATGValidator.svg)](https://cocoapods.org/pods/ATGValidator)
 [![GitHub issues](https://img.shields.io/github/issues/altayer-digital/ATGValidator.svg)](https://github.com/altayer-digital/ATGValidator/issues)
 [![GitHub license](https://img.shields.io/github/license/altayer-digital/ATGValidator.svg)](https://github.com/altayer-digital/ATGValidator/blob/master/LICENSE.md)
 
@@ -19,21 +17,18 @@ You can find a sample project with form validation in [here](https://github.com/
 
 ## Installation
 
-#### Carthage
+This fork distributes `ATGValidator` as a Swift Package. The upstream Carthage and CocoaPods integrations have been removed.
 
-`ATGValidator` can be installed using [Carthage](https://github.com/Carthage/Carthage). To do so simply add the following line to your `Cartfile`;
+In Xcode: **File → Add Package Dependencies…** and enter the repository URL.
 
+In `Package.swift`:
+
+```swift
+.package(url: "https://github.com/Tiny-Home-Consulting/ATGValidator", branch: "master")
 ```
-github "altayer-digital/ATGValidator" ~> 1.0.0
-```
 
-#### Cocoapods
+Add the `ATGValidator` library product to any target that imports it.
 
-To use `ATGValidator` with cocoapods, add the following line to the `Podfile`;
-
-```
-pod 'ATGValidator', '~> 1.0'
-```
 ## Usage
 First step to add validation is to set the validation rules on the ui element. Any UI element conforming to `ValidatableInterface` accepts an array of rules.
 ```swift
